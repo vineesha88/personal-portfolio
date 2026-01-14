@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cards{
+    height:100vh;
+    background-color:  #0f0f0f;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    gap: 20px;
+}
+.box{
+background-color: #222;
+color: white;
+display: grid;
+place-items: center;
+font-size: 18px;
+border-radius: 10px;
+}
+.translate{
+    background-color:crimson;
+   animation: moveX 2s ease-in-out infinite;
+}
+@keyframes moveX {
+    0%{
+        transform: translate(0);
+    }
+    50%{
+        transform: translate(50px);
+    }
+    100%{
+         transform: translate(0);
+    }
+}
+.pulse{
+    background-color: dodgerblue;
+    animation:pulse 1.5s ease-in-out infinite;
+    border-radius: 50%;
+}
+@keyframes pulse{
+    0%{
+        transform: scale(1);
+
+    }
+    50%{
+        transform: scale(1.2);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+.rotate{
+    background-color: limegreen;
+    animation:rotate 3s linear infinite;
+}
+@keyframes rotate {
+    0%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform:rotate(360deg);
+    }
+    100%{
+         transform:rotate(0deg);
+    }
+}
+.hover{
+    background-color:#444;
+transition:transform 0.5s ;
+}
+.hover:hover{
+    transform:translatex(30px);
+    background: #777;
+}
+.morph{
+    background-color: orange;
+    animation: morph 3s ease-in-out infinite;
+}
+@keyframes morph{
+    0%{
+        border-radius: 50%;
+        transform: scale(1);
+    }
+    50%{
+         border-radius: 20% 60% 80% 40%;
+    transform: scale(1.2);
+    }
+    100%{
+         border-radius:50%  ;
+    transform: scale(1);
+    }
+}
+.shake {
+  background: rebeccapurple;
+  animation: shake 0.6s ease-in-out infinite;
+}
+
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+  75% {
+    transform: translateX(-5px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
